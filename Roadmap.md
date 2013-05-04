@@ -1,4 +1,3 @@
-
 ## Immediate upcoming releases (2.1 - 2.3)
 - UI: Basic visualizations
 - UI: Real-time view of scan progress
@@ -10,6 +9,7 @@
 - Modules: Make sfp_portscan_basic threaded for faster scanning and grab banners upon connect
 - New Module: Social media accounts
 - New Module: ISPs (derived from traceroute)
+- New Module: SSL certs - expiring, issuer info, etc.
 
 ## Medium term releases (2.4 - 2.7)
 - UI: Compare scan results to identify differences
