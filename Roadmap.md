@@ -1,0 +1,22 @@
+
+## Immediate upcoming releases (2.1 - 2.3)
+- UI: Basic visualizations
+- UI: Real-time view of scan progress
+- UI: Searching
+- UI: Clone scans
+- UI / Modules: Make use of risk, confidence and visibility scoring
+- Modules: Improve sfp_dns for more thorough DNS searches (MX records, etc.)
+- Modules: Improve sfp_ripe to be smarter at finding owned netblocks
+- Modules: Make sfp_portscan_basic threaded for faster scanning and grab banners upon connect
+- New Module: Social media accounts
+- New Module: ISPs (derived from traceroute)
+
+## Medium term releases (2.4 - 2.7)
+- UI: Compare scan results to identify differences
+- UI: Scan profiles, for using pre-defined scan configurations
+- UI: Be able to define a scan by outputs rather than just modules
+- New Modules: Integration with other scanners
+
+## Long term releases (3.x)
+- Online / hosted version
+- Interactive visualizations...
