@@ -2,6 +2,7 @@
 - UI: Basic visualizations
 - UI: Real-time view of scan progress
 - UI: Searching
+- UI: Be able to trace results to their source
 - UI: Clone scans
 - UI / Modules: Make use of risk, confidence and visibility scoring
 - Modules: Improve sfp_dns for more thorough DNS searches (MX records, etc.)
