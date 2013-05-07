@@ -1,4 +1,5 @@
 ## Immediate upcoming releases (2.1 - 2.3)
+- Overall: Python 3 support
 - UI: Basic visualizations
 - UI: Real-time view of scan progress
 - UI: Searching
