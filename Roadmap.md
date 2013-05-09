@@ -1,6 +1,7 @@
 ## Immediate upcoming releases (2.1 - 2.3)
 - Overall: Python 3 support
 - Overall: Use the UI to obtain latest modules, potentially distinguish between trusted and external
+- Overall: SOCKS proxy support
 - UI: Basic visualizations
 - UI: Real-time view of scan progress
 - UI: Searching
