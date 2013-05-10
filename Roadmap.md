@@ -9,6 +9,7 @@
 - UI: Clone scans
 - UI / Modules: Make use of risk, confidence and visibility scoring
 - Modules: Improve sfp_dns for more thorough DNS searches (MX records, etc.)
+- Modules: Improve sfp_dns to enable specifying alternate DNS servers
 - Modules: Improve sfp_ripe to be smarter at finding owned netblocks
 - Modules: Make sfp_portscan_basic threaded for faster scanning and grab banners upon connect
 - New Module: Social media accounts
