@@ -1,11 +1,11 @@
 # Release Notes
 
 ## 2.0.1 - Bug fix release
-Issue #2: Default bind address/port corrected to be 127.0.0.1:5001.
-Issue #3: Links that return a HTTP 301 or 302 and supply cookies will have them re-used on the redirect.
-Issue #4, #7 & #8: Documentation improvements.
-Issue #5: Better UTF handling.
-Issue #9: Handling malformed JSON from external web services like RIPE and GeoIP.
+* Issue #2: Default bind address/port corrected to be 127.0.0.1:5001.
+* Issue #3: Links that return a HTTP 301 or 302 and supply cookies will have them re-used on the redirect.
+* Issue #4, #7 & #8: Documentation improvements.
+* Issue #5: Better UTF handling.
+* Issue #9: Handling malformed JSON from external web services like RIPE and GeoIP.
 
 ## 2.0.0 - Major release
 SpiderFoot has been completely re-written from the ground up - the only similarities between the old version (0.1b) and 2.0.0 are the overall objectives of the tool and the name!
