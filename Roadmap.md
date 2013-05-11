@@ -15,6 +15,7 @@
 - New Module: Social media accounts
 - New Module: ISPs (derived from traceroute)
 - New Module: SSL certs - expiring, issuer info, etc.
+- New Module: Identify whether the IP or domain appears on any malicious domain lists, RBLs, etc.
 
 ## Medium term releases (2.4 - 2.7)
 - UI: Compare scan results to identify differences
