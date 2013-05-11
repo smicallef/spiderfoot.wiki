@@ -13,7 +13,7 @@
 - Modules: Improve sfp_ripe to be smarter at finding owned netblocks
 - Modules: Make sfp_portscan_basic threaded for faster scanning and grab banners upon connect
 - New Module: Social media accounts
-- New Module: ISPs (derived from traceroute)
+- New Module: ISPs (derived from traceroute or BGP)
 - New Module: SSL certs - expiring, issuer info, etc.
 - New Module: Identify whether the IP or domain appears on any malicious domain lists, RBLs, etc.
 
