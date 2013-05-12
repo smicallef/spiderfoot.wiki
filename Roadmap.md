@@ -1,6 +1,13 @@
+## Next release (2.0.2): Late May / early June
+- Add additional default filters to sfp_spider
+- Improve sfp_spider to optionally randomize User-Agent strings
+- Improve sfp_dns for more thorough DNS searches (MX records, etc.)
+- Improve sfp_dns to enable specifying alternate DNS servers
+- Make sfp_portscan_basic threaded for faster scanning and grab banners upon connect
+- Improve sfp_ripe to be smarter at finding owned netblocks
+
 ## Immediate upcoming releases (2.1 - 2.3)
 - Overall: Python 3 support
-- Overall: Use the UI to obtain latest modules, potentially distinguish between trusted and external
 - Overall: SOCKS proxy support
 - UI: Basic visualizations
 - UI: Real-time view of scan progress
@@ -8,16 +15,13 @@
 - UI: Be able to trace results to their source
 - UI: Clone scans
 - UI / Modules: Make use of risk, confidence and visibility scoring
-- Modules: Improve sfp_dns for more thorough DNS searches (MX records, etc.)
-- Modules: Improve sfp_dns to enable specifying alternate DNS servers
-- Modules: Improve sfp_ripe to be smarter at finding owned netblocks
-- Modules: Make sfp_portscan_basic threaded for faster scanning and grab banners upon connect
 - New Module: Social media accounts
 - New Module: ISPs (derived from traceroute or BGP)
 - New Module: SSL certs - expiring, issuer info, etc.
 - New Module: Identify whether the IP or domain appears on any malicious domain lists, RBLs, etc.
 
 ## Medium term releases (2.4 - 2.7)
+- Overall: Use the UI to obtain latest modules, potentially distinguish between trusted and external
 - UI: Compare scan results to identify differences
 - UI: Scan profiles, for using pre-defined scan configurations
 - UI: Be able to define a scan by outputs rather than just modules
