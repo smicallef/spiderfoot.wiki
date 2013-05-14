@@ -9,6 +9,7 @@
 ## Immediate upcoming releases (2.1 - 2.3)
 - Overall: Python 3 support
 - Overall: SOCKS proxy support
+- Overall: Run multiple scans simultaneously
 - UI: Basic visualizations
 - UI: Real-time view of scan progress
 - UI: Searching
