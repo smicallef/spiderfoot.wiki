@@ -5,6 +5,7 @@
 - Improve sfp_dns to enable specifying alternate DNS servers
 - Make sfp_portscan_basic threaded for faster scanning and grab banners upon connect
 - Improve sfp_ripe to be smarter at finding owned netblocks
+- Fix issue #11
 
 ## Immediate upcoming releases (2.1 - 2.3)
 - Overall: Python 3 support
