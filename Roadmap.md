@@ -2,10 +2,11 @@
 - Add additional default filters to sfp_spider
 - Improve sfp_spider to optionally randomize User-Agent strings
 - Improve sfp_dns for more thorough DNS searches (MX records, etc.)
-- Improve sfp_dns to enable specifying alternate DNS servers
+- Enable specifying an alternate DNS server for lookups by all modules
 - Make sfp_portscan_basic threaded for faster scanning and grab banners upon connect
 - Improve sfp_ripe to be smarter at finding owned netblocks
 - Fix issue #11
+- Fix issue #12
 
 ## Immediate upcoming releases (2.1 - 2.3)
 - Overall: Python 3 support
