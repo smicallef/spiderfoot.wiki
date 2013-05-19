@@ -4,7 +4,6 @@
 - Improve sfp_dns for more thorough DNS searches (MX records, etc.)
 - Enable specifying an alternate DNS server for lookups by all modules
 - Make sfp_portscan_basic threaded for faster scanning and grab banners upon connect
-- Improve sfp_ripe to be smarter at finding owned netblocks
 - Fix issue #11
 - Fix issue #12
 
@@ -23,6 +22,7 @@
 - New Module: ISPs (derived from traceroute or BGP)
 - New Module: SSL certs - expiring, issuer info, etc.
 - New Module: Identify whether the IP or domain appears on any malicious domain lists, RBLs, etc.
+- Improve sfp_ripe to be smarter at finding owned netblocks
 
 ## Medium term releases (2.4 - 2.7)
 - Overall: Use the UI to obtain latest modules, potentially distinguish between trusted and external
