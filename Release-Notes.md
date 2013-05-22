@@ -9,6 +9,7 @@
 - sfp_portscan_basic now banner grabs
 - Fixed issue #11
 - Fixed issue #12
+- NOTE: Databases from previous versions cannot be used with 2.0.2! I will make future versions more backwards compatible.
 
 ## 2.0.1 - Bug fix release
 * Issue #2: Default bind address/port corrected to be 127.0.0.1:5001.
