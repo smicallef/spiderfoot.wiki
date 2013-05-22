@@ -1,5 +1,15 @@
 # Release Notes
 
+## 2.0.2 - Enhancements & Bug fix release
+- Add additional default filters to sfp_spider
+- Improve sfp_spider to optionally randomize User-Agent strings from a file
+- Improve sfp_dns for more thorough DNS searches (MX records, DNS servers)
+- Enable specifying an alternate DNS server for lookups by all modules
+- Make sfp_portscan_basic threaded for faster scanning, configurable number of threads
+- sfp_portscan_basic now banner grabs
+- Fixed issue #11
+- Fixed issue #12
+
 ## 2.0.1 - Bug fix release
 * Issue #2: Default bind address/port corrected to be 127.0.0.1:5001.
 * Issue #3: Links that return a HTTP 301 or 302 and supply cookies will have them re-used on the redirect.
