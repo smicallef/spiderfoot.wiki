@@ -1,5 +1,5 @@
 SpiderFoot scanning functionality is broken up into _modules_ that communicate using _events_. The modules are as follows:
-* **sfp_dns**: Performs a number of DNS checks to obtain IP Addresses and Affiliates.
+* **sfp_dns**: Performs a number of DNS checks to obtain IP Addresses, MX/NS records and Affiliates.
 * **sfp_geoip**: Identifies the physical location of IP addresses identified.
 * **sfp_googlesearch**: Some light Google scraping to identify links for spidering.
 * **sfp_mail**: Identify e-mail addresses in any obtained web content.
@@ -21,6 +21,8 @@ Different modules provide different data elements, an element being an IP Addres
 * **INITIAL_TARGET**: The target supplied by the user via the SpiderFoot UI.
 * **IP_ADDRESS**: An IP address a target sub-domain/host was found on.
 * **NETBLOCK**: A netblock owned by the target.
+* **PROVIDER_MAIL**: Email gateway (MX records in DNS for the target.)
+* **PROVIDER_DNS**: DNS servers (NS records in DNS for the target.)
 * **LINKED_URL_INTERNAL**: An internal URL linked within the target.
 * **LINKED_URL_EXTERNAL**: An external URL linked to from the target.
 * **RAW_DATA**: Raw data from a page fetched from the target and from other queries.
