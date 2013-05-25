@@ -1,3 +1,9 @@
+## 2.0.3 Release: Mid-June
+- New module: Social media footprint
+- New Module: SSL certs - expiring, issuer info, etc.
+- New module: Identify web frameworks (JQuery, etc.)
+- Fix internal database linkage issue resulting in recursive mappings
+
 ## Immediate upcoming releases (2.1 - 2.3)
 - Overall: Python 3 support
 - Overall: MacOS X support
@@ -9,9 +15,7 @@
 - UI: Be able to trace results to their source
 - UI: Clone scans
 - UI / Modules: Make use of risk, confidence and visibility scoring
-- New Module: Social media accounts
 - New Module: ISPs (derived from traceroute or BGP)
-- New Module: SSL certs - expiring, issuer info, etc.
 - New Module: Identify whether the IP or domain appears on any malicious domain lists, RBLs, etc.
 - Improve sfp_ripe to be smarter at finding owned netblocks
 
