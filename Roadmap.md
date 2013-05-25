@@ -3,6 +3,7 @@
 - New Module: SSL certs - expiring, issuer info, etc.
 - New module: Identify web frameworks (JQuery, etc.)
 - Fix internal database linkage issue resulting in recursive mappings
+- Fix Issue #13
 
 ## Immediate upcoming releases (2.1 - 2.3)
 - Overall: Python 3 support
