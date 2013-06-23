@@ -3,10 +3,10 @@
 - New module: Identify web frameworks (JQuery, etc.)
 - Merge sfp_subdomain and sfp_dns modules for reduced duplication
 - Fix internal database linkage issue resulting in recursive mappings
-- Fix Issue #14
 
 ## 2.0.4 Release: Late-July
 - New Module: SSL certs - expiring, issuer info, etc.
+- Fix Issue #14
 - Fix Issue #13
 
 ## Immediate upcoming releases (2.1 - 2.3)
