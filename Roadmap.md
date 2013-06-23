@@ -6,6 +6,7 @@
 
 ## 2.0.4 Release: Late-July
 - New Module: SSL certs - expiring, issuer info, etc.
+- Improve sfp_ripe to be smarter at finding owned netblocks
 - Fix Issue #14
 - Fix Issue #13
 
@@ -22,7 +23,6 @@
 - UI / Modules: Make use of risk, confidence and visibility scoring
 - New Module: ISPs (derived from traceroute or BGP)
 - New Module: Identify whether the IP or domain appears on any malicious domain lists, RBLs, etc.
-- Improve sfp_ripe to be smarter at finding owned netblocks
 
 ## Medium term releases (2.4 - 2.7)
 - Overall: Use the UI to obtain latest modules, potentially distinguish between trusted and external
