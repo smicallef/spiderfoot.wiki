@@ -1,5 +1,13 @@
 # Release Notes
 
+## 2.0.3 - Enhancements & Bug fix release
+- New module: Social media footprint
+- New module: Identify web frameworks (JQuery, etc.)
+- Enhancement to sfp_pageinfo module: Identify externally hosted Javascript
+- Merge sfp_subdomain and sfp_dns modules for reduced duplication
+- Fix internal database linkage issue resulting in recursive mappings
+- Fix bug in filtering (Issue #16)
+
 ## 2.0.2 - Enhancements & Bug fix release
 - Add additional default filters to sfp_spider
 - Improve sfp_spider to optionally randomize User-Agent strings from a file
