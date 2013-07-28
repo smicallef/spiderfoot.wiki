@@ -1,11 +1,3 @@
-## 2.0.3 Release: Late-July
-- New module: Social media footprint
-- New module: Identify web frameworks (JQuery, etc.)
-- Enhancement to sfp_pageinfo module: Identify externally hosted Javascript
-- Merge sfp_subdomain and sfp_dns modules for reduced duplication
-- Fix internal database linkage issue resulting in recursive mappings
-- Fix bug in filtering (Issue #16)
-
 ## 2.0.4 Release: Late-August
 - New Module: SSL certs - expiring, issuer info, etc.
 - Improve sfp_ripe to be smarter at finding owned netblocks
