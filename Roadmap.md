@@ -1,6 +1,7 @@
 ## 2.0.4 Release: Late-August
 - New Module: SSL certs - expiring, issuer info, etc.
 - Improve sfp_similar module to search all Internet TLDs for existence of the target
+- Improve sfp_dns to identify and handle cases where wildcard DNS is enabled
 
 ## 2.0.5 Release: Late-September
 - Improve sfp_ripe to be smarter at finding owned netblocks
