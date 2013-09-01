@@ -1,8 +1,10 @@
 ## INSTALLING AND RUNNING ON *NIX
 
-SpiderFoot is written in Python (2.7), so to run on Linux/Solaris/etc. you need Python 2.7 installed, in addition to the CherryPy and Mako modules.
+SpiderFoot is written in Python (2.7), so to run on Linux/Solaris/etc. you need Python 2.7 installed, in addition to the M2Crypto, CherryPy and Mako modules.
 
 To install the dependencies using PIP (https://pypi.python.org/pypi/pip), do the following:
+
+`$ pip install M2Crypto`
 
 `$ pip install cherrypy`
 
