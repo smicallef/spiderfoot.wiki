@@ -1,5 +1,11 @@
 # Release Notes
 
+## 2.0.4 - Enhancements & Bug fix release
+- New module: Search all Internet TLDs for targets with the same name (sfp_searchtld), with threading and handling wildcard DNS
+- New module: Obtain SSL certificate information (issued to, issued by) and check for host-mismatch, expiry and approaching expiry
+- Improve sfp_dns to identify and handle cases where wildcard DNS is enabled
+- A number of bug fixes, should improve the amount of results returned
+
 ## 2.0.3 - Enhancements & Bug fix release
 - New module: Social media footprint
 - New module: Identify web frameworks (JQuery, etc.)
