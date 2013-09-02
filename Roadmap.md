@@ -2,6 +2,7 @@
 - Improve sfp_ripe to be smarter at finding owned netblocks
 - New Module: ISPs (derived from traceroute or BGP)
 - New Module: Identify whether the IP or domain appears on any malicious domain lists, RBLs, etc.
+- Enable the loading of user-agent strings and sub-domains from files and URLs.
 - Fix Issue #14
 - Fix Issue #13
 
