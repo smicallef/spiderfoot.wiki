@@ -6,6 +6,7 @@
 - Fix Issue #13
 - Fix Issue #19
 - Fix Issue #23
+- Fix Issue #24
 
 ## Immediate upcoming releases (2.1 - 2.3)
 - Overall: Python 3 support
