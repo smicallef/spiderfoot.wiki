@@ -3,14 +3,16 @@
 - New Module: ISPs (derived from traceroute or BGP)
 - New Module: Identify whether the IP or domain appears on any malicious domain lists, RBLs, etc.
 - Enable the loading of user-agent strings and sub-domains from files and URLs.
-- Fix Issue #14
 - Fix Issue #13
+- Fix Issue #19
+- Fix Issue #23
 
 ## Immediate upcoming releases (2.1 - 2.3)
 - Overall: Python 3 support
 - Overall: MacOS X support
 - Overall: SOCKS proxy support
 - Overall: Run multiple scans simultaneously
+- Overall: Fix Issue #14 (performance with large result sets)
 - UI: Basic visualizations
 - UI: Real-time view of scan progress
 - UI: Searching
