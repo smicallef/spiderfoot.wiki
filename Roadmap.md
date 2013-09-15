@@ -3,6 +3,7 @@
 - New Module: Identify whether the IP or domain appears on any malicious domain lists, RBLs, etc.
 - New Module: Google Dorks checks
 - Run scans simultaneously
+- Option to configure a new scan by results desired, rather than just modules
 - Browse scan results and see their inter-relation
 - Search scan results
 - Fix Issue #13
