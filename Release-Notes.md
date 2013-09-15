@@ -1,5 +1,14 @@
 # Release Notes
 
+## 2.0.5 - Enhancements & Bug fix release
+- Improve sfp_ripe to be smarter at finding owned netblocks
+- Enable the loading of user-agent strings and sub-domains from files and URLs (Enhancement #20)
+- Browse back button navigation (Enhancement #28)
+- Fixed Issue #19
+- Fixed Issue #23
+- Fixed Issue #24
+- Fixed Issue #29
+
 ## 2.0.4 - Enhancements & Bug fix release
 - New module: Search all Internet TLDs for targets with the same name (sfp_searchtld), with threading and handling wildcard DNS
 - New module: Obtain SSL certificate information (issued to, issued by) and check for host-mismatch, expiry and approaching expiry
