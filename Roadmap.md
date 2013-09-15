@@ -1,13 +1,4 @@
-## 2.0.5 Release: mid-September
-- Improve sfp_ripe to be smarter at finding owned netblocks
-- Enable the loading of user-agent strings and sub-domains from files and URLs (Enhancement #20)
-- Browse back button navigation (Enhancement #28)
-- Fix Issue #19
-- Fix Issue #23
-- Fix Issue #24
-- Fix Issue #29
-
-## 2.0.6 Release: Late-September / Early-October
+## 2.0.6 Release: Early-October
 - New Module: ISPs (derived from traceroute or BGP)
 - New Module: Identify whether the IP or domain appears on any malicious domain lists, RBLs, etc.
 - Fix Issue #13
