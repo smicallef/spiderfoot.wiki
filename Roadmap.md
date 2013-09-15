@@ -1,9 +1,13 @@
-## 2.0.6 Release: Early-October
+## 2.1 Release: November
 - New Module: ISPs (derived from traceroute or BGP)
 - New Module: Identify whether the IP or domain appears on any malicious domain lists, RBLs, etc.
+- New Module: Google Dorks checks
+- Run scans simultaneously
+- Browse scan results and see their inter-relation
+- Search scan results
 - Fix Issue #13
 
-## Immediate upcoming releases (2.1 - 2.3)
+## Immediate upcoming releases (2.2 - 2.3)
 - Overall: Python 3 support
 - Overall: MacOS X support
 - Overall: SOCKS proxy support
@@ -11,8 +15,6 @@
 - Overall: Fix Issue #14 (performance with large result sets)
 - UI: Basic visualizations
 - UI: Real-time view of scan progress
-- UI: Searching
-- UI: Be able to trace results to their source
 - UI: Clone scans
 - UI / Modules: Make use of risk, confidence and visibility scoring
 
