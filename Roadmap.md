@@ -17,7 +17,7 @@
 - Overall: SOCKS proxy support
 - Overall: Run multiple scans simultaneously
 - Overall: Fix Issue #14 (performance with large result sets)
-- UI: More  advanced
+- UI: More  advanced visualizations
 - UI: Real-time view of scan progress
 - UI: Clone scans
 - UI / Modules: Make use of risk, confidence and visibility scoring
