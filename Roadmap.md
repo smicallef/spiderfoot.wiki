@@ -2,10 +2,13 @@
 - New Module: ISPs (derived from traceroute or BGP)
 - New Module: Identify whether the IP or domain appears on any malicious domain lists, RBLs, etc.
 - New Module: Google Dorks checks
-- Run scans simultaneously
+- New Module: Bing searches
+- New Module: Affiliate information extraction
+- Search TLD Module enhanced to use Mozilla's public TLD list
 - Option to configure a new scan by results desired, rather than just modules
 - Browse scan results and see their inter-relation
-- Search scan results
+- UI enhancements
+- Visualizations(!)
 - Fix Issue #13
 
 ## Immediate upcoming releases (2.2 - 2.3)
@@ -14,7 +17,7 @@
 - Overall: SOCKS proxy support
 - Overall: Run multiple scans simultaneously
 - Overall: Fix Issue #14 (performance with large result sets)
-- UI: Basic visualizations
+- UI: More  advanced
 - UI: Real-time view of scan progress
 - UI: Clone scans
 - UI / Modules: Make use of risk, confidence and visibility scoring
