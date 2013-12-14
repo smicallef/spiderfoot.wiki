@@ -3,7 +3,7 @@
 - New Module: Identify whether the IP or domain appears on any malicious domain lists, RBLs, etc.
 - New Module: Bing searches, also for identifying co-hosted sites
 - New Module: Affiliate information extraction
-- New Mobile: Non-standard HTTP headers
+- New Module: Non-standard HTTP headers
 - Look up ARIN as well as RIPE for netblocks
 - Search TLD Module enhanced to use Mozilla's public TLD list
 - Option to configure a new scan by results desired in addition to modules
