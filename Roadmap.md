@@ -1,12 +1,12 @@
-## 2.1 Release: November
+## 2.1 Release: January 2014
 - New Module: ISPs (derived from traceroute or BGP)
 - New Module: Identify whether the IP or domain appears on any malicious domain lists, RBLs, etc.
-- New Module: Google Dorks checks
-- New Module: Bing searches
+- New Module: Bing searches, also for identifying co-hosted sites
 - New Module: Affiliate information extraction
+- New Mobile: Non-standard HTTP headers
+- Look up ARIN as well as RIPE for netblocks
 - Search TLD Module enhanced to use Mozilla's public TLD list
-- Option to configure a new scan by results desired, rather than just modules
-- Browse scan results and see their inter-relation
+- Option to configure a new scan by results desired in addition to modules
 - UI enhancements
 - Visualizations(!)
 - Fix Issue #13
