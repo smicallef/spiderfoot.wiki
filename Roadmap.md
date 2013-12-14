@@ -1,5 +1,5 @@
 ## 2.1 Release: January 2014
-- New Module: ISPs (derived from traceroute or BGP)
+- New Module: ISPs (derived from BGP)
 - New Module: Identify whether the IP or domain appears on any malicious domain lists, RBLs, etc.
 - New Module: Bing searches, also for identifying co-hosted sites
 - New Module: Affiliate information extraction
