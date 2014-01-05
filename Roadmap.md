@@ -1,15 +1,8 @@
-## 2.1 Release: January 2014
-- New Module: ISPs (derived from BGP)
-- New Module: Identify whether the IP or domain appears on any malicious domain lists, RBLs, etc.
-- New Module: Bing searches, also for identifying co-hosted sites
-- New Module: Affiliate information extraction
-- New Module: Non-standard HTTP headers
-- Look up ARIN as well as RIPE for netblocks
-- Search TLD Module enhanced to use Mozilla's public TLD list
-- Option to configure a new scan by results desired in addition to modules
-- UI enhancements
-- Visualizations(!)
-- Fix Issue #13
+## 2.1.1 Release: Late January / Early February 2014
+- New Module: SORBS lookup (mail relay / spammer check for domains and IPs)
+- Update sfp_malcheck to look up identified IPs as being potential TOR exit nodes.
+- Update sfp_ir to query ARIN and not just RIPE for identifying netblocks.
+- Update sfp_ir to obtain AS and netblock information for affiliates.
 
 ## Immediate upcoming releases (2.2 - 2.3)
 - Overall: Python 3 support
