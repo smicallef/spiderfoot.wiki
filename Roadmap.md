@@ -1,8 +1,11 @@
 ## 2.1.1 Release: Late January / Early February 2014
 - New Module: SORBS lookup (mail relay / spammer check for domains and IPs)
+- New Module (or in sfp_malcheck): Query VirusTotal
 - Update sfp_malcheck to look up identified IPs as being potential TOR exit nodes.
 - Update sfp_ir to query ARIN and not just RIPE for identifying netblocks.
 - Update sfp_ir to obtain AS and netblock information for affiliates.
+- Fix sfp_malcheck to supply the malicious site name in the element consistently.
+- Fix site keyword identification when dealing with targets that are sub-domains.
 
 ## Immediate upcoming releases (2.2 - 2.3)
 - Overall: Python 3 support
