@@ -1,30 +1,35 @@
-## 2.1.1 Release: Late January / Early February 2014
-- New Module: SORBS lookup (mail relay / spammer check for domains and IPs)
-- New Module (or in sfp_malcheck): Query VirusTotal
-- Update sfp_malcheck to look up identified IPs as being potential TOR exit nodes.
-- Update sfp_ir to query ARIN and not just RIPE for identifying netblocks.
-- Update sfp_ir to obtain AS and netblock information for affiliates.
-- Fix sfp_malcheck to supply the malicious site name in the element consistently.
-- Fix site keyword identification when dealing with targets that are sub-domains.
+## 2.1.1 Release: Late January
+* Check same subnets and owned netblocks for whether malicious IPs are found within (target, co-hosts, affiliates)
+* SORBS and other blacklist checks (target, co-hosts, affiliates)
+* Identify whether IPs are known TOR exit nodes (target, co-hosts, affiliates)
+* zone-h.org look-up for defacement checks (target, co-hosts, affiliates)
+* Palevo checker added to malicious checker
+* IP list of malwaredomains added to malicious checker
+* Record the subnet an IP lives within
+* DNS module to (optionally) iterate over subnets and netblocks
+* DNS to perform look-aside queries for identified IPs
+* Idenfify wordpress sites
+* Create cache dir if it doesn't exist
+* Real-time updating status screen for a scan to monitor progress
 
-## Immediate upcoming releases (2.2 - 2.3)
-- Overall: Python 3 support
-- Overall: MacOS X support
-- Overall: SOCKS proxy support
-- Overall: Run multiple scans simultaneously
-- Overall: Fix Issue #14 (performance with large result sets)
-- UI: More  advanced visualizations
-- UI: Real-time view of scan progress
-- UI: Clone scans
-- UI / Modules: Make use of risk, confidence and visibility scoring
+## 2.1.2 Release: Late February
+- SOCKS proxy support
+- Multiple simultaneous scans
+- Easily identify issues that may have impacted scan quality
+
+## 2.1.3 Release: March
+- VirusTotal, SHODAN, Facebook and Github plug-ins
+
+## Upcoming releases (2.2 - 2.3)
+- Revised data model
+- Target IPs, hostnames and more rather than just domains
+- More advanced visualizations
+- Scan configuration profiles
+- Make use of risk, confidence and visibility scoring in modules
+- Searching
+- Alternative SQL database back-end for more scale and faster performance
 
 ## Medium term releases (2.4 - 2.7)
-- Overall: Use the UI to obtain latest modules, potentially distinguish between trusted and external
-- UI: Compare scan results to identify differences
-- UI: Scan profiles, for using pre-defined scan configurations
-- UI: Be able to define a scan by outputs rather than just modules
-- New Modules: Integration with other scanners
-
-## Long term releases (3.x)
-- Online / hosted version
-- Interactive visualizations...
+- Pull down latest modules from github via the UI
+- Compare scan results to identify differences
+- ...
