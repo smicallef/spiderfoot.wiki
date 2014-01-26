@@ -1,4 +1,3 @@
-# Release Notes
 ## 2.1.1 - Enhancements & Bug fix release
 * Check same subnets and owned netblocks for whether malicious IPs are found within (target, co-hosts, affiliates)
 * SORBS and other blacklist checks (target, co-hosts, affiliates)
