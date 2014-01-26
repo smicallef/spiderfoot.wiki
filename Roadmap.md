@@ -1,10 +1,13 @@
 ## 2.1.2 Release: Late February
 - SOCKS proxy support
-- Multiple simultaneous scans
+- Real-time scan progress viewer
 - Easily identify issues that may have impacted scan quality
-- VirusTotal, SHODAN, Facebook and Github plug-ins
+- VirusTotal, SHODAN, Facebook, Xing, Pastebin and Github plug-ins
 
 ## Upcoming releases (2.2 - 2.3)
+- Multiple simultaneous scans
+- UI enhancements
+- Visualizations
 - Revised data model
 - Target IPs, hostnames and more rather than just domains
 - More advanced visualizations
