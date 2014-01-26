@@ -1,4 +1,19 @@
 # Release Notes
+## 2.1.1 - Enhancements & Bug fix release
+* Check same subnets and owned netblocks for whether malicious IPs are found within (target, co-hosts, affiliates)
+* SORBS and other blacklist checks (target, co-hosts, affiliates)
+* Identify whether IPs are known TOR exit nodes (target, co-hosts, affiliates)
+* zone-h.org look-up for defacement checks (target, co-hosts, affiliates)
+* Palevo checker added to malicious checker
+* IP list of malwaredomains added to malicious checker
+* Record the subnet an IP lives within
+* DNS module iterates over subnets and netblocks
+* DNS to perform look-aside queries for identified IPs
+* Idenfify wordpress sites
+* Create cache dir if it doesn't exist
+* Real-time updating status screen for a scan to monitor progress
+* XSS and CSRF security fix
+* Bug fix when looking up PhishTank removing false positives
 
 ## 2.1.0 - Major release
 - New Module (sfp_malcheck): Identify whether an IP or domain (target, co-host or affiliate) appears on any malicious domain lists, RBLs, etc.
