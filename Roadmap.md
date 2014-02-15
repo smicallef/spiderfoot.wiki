@@ -2,6 +2,11 @@
 - SOCKS proxy support
 - Real-time scan progress viewer
 - Easily identify issues that may have impacted scan quality
+- Look up Autoshun (www.autoshun.org) as part of malicious checks
+- Look up SANS (isc.sans.edu) as part of malicious checks
+- Update GeoIP checker
+
+## 2.1.3 Release: Late March
 - VirusTotal, SHODAN, Facebook, Xing, Pastebin and Github plug-ins
 
 ## Upcoming releases (2.2 - 2.3)
