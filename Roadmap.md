@@ -1,4 +1,4 @@
-## 2.1.2 Release: Early March
+## 2.1.2 Release: Mid March
 - SOCKS proxy support (available on github now)
 - Real-time scan progress viewer
 - Easily identify issues that may have impacted scan quality
