@@ -1,3 +1,12 @@
+## 2.1.2 - Enhancements & Bug fix release
+- SOCKS proxy support
+- Real-time scan progress viewer
+- Looks up Autoshun (www.autoshun.org) as part of malicious checks
+- Looks up SANS (isc.sans.edu) as part of malicious checks
+- Updated GeoIP checker
+- Fixed issue #39
+- Fixed issue #37
+
 ## 2.1.1 - Enhancements & Bug fix release
 * Check same subnets and owned netblocks for whether malicious IPs are found within (target, co-hosts, affiliates)
 * SORBS and other blacklist checks (target, co-hosts, affiliates)
