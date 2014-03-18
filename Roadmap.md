@@ -1,4 +1,5 @@
 ## 2.1.3 Release: Early to mid-April
+- AlienVault and OpenBL.org checks added to malicious checker
 - VirusTotal, SHODAN, Facebook, Xing, Pastebin and Github plug-ins
 
 ## Upcoming releases (2.2 - 2.3)
