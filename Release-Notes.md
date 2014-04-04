@@ -1,3 +1,9 @@
+## 2.1.3 - Enhancements & Bug fix release
+- AlienVault and OpenBL.org checks added to malicious checker
+- VirusTotal, SHODAN and PasteBin modules
+- Human name identifier module
+- Some small bug fixes
+
 ## 2.1.2 - Enhancements & Bug fix release
 - SOCKS proxy support
 - Real-time scan progress viewer
