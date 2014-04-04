@@ -4,6 +4,7 @@
 - Module to extract cookies
 - Module to extract 'Keywords'
 - Module to extract downloadable file names (.exe, .pdf, .doc, etc.)
+- Module to check totalhash.com
 
 ## 2.2 Major Release: May/June
 - Revised data model (enabling the targeting of more than just domain names)
