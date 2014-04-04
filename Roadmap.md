@@ -1,10 +1,4 @@
-## 2.1.3 Release: Early April
-- AlienVault and OpenBL.org checks added to malicious checker (already on github)
-- VirusTotal, SHODAN and PasteBin modules (already on github)
-- Human name identifier module (already on github)
-- Some small bug fixes (already on github)
-
-## 2.1.4 Release: Late April
+## 2.1.4 Release: Late April / Early May
 - LinkedIn, Google+, Github, Xing, Twitter and Facebook modules (if not too hindered by their APIs and vetting)
 
 ## 2.2 Major Release: May/June
