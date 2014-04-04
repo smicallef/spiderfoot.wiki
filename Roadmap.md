@@ -1,16 +1,22 @@
 ## 2.1.4 Release: Late April / Early May
-- LinkedIn, Google+, Github, Xing, Twitter and Facebook modules (if not too hindered by their APIs and vetting)
+- LinkedIn, Google+, Xing. Jigsaw and Facebook modules (if not too hindered by their APIs and vetting)
+- Github and Twitter modules
+- Module to extract cookies
+- Module to extract 'Keywords'
+- Module to extract downloadable file names (.exe, .pdf, .doc, etc.)
 
 ## 2.2 Major Release: May/June
 - Revised data model (enabling the targeting of more than just domain names)
 - More visualizations
+- Extract file meta data
 - Multiple simultaneous scans
 - UI enhancements
+- Basic CLI capabilities
 - Searching
+- Scan configuration profiles
 
 ## Upcoming releases (2.3 - 2.4)
 - Even more advanced visualizations
-- Scan configuration profiles
 - Make use of risk, confidence and visibility scoring in modules
 - Alternative SQL database back-end for more scale and faster performance
 
