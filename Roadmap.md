@@ -1,10 +1,10 @@
 ## 2.1.4 Release: Late April / Early May
 - LinkedIn, Google+, Xing. Jigsaw and Facebook modules (if not too hindered by their APIs and vetting)
 - Github and Twitter modules
-- Module to extract cookies
+- Module to extract cookies [on github now]
 - Module to extract 'Keywords'
-- Module to extract downloadable file names (.exe, .pdf, .doc, etc.)
-- Module to check totalhash.com
+- Module to extract downloadable file names (.exe, .pdf, .doc, etc.) [on github now]
+- Extend malicious check module to query totalhash.com and threatexpert.com [on github now]
 
 ## 2.2 Major Release: May/June
 - Revised data model (enabling the targeting of more than just domain names)
