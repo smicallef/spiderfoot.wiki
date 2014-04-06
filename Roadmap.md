@@ -2,8 +2,8 @@
 - Module to extract cookies **[on github now]**
 - Module to extract downloadable file names (.exe, .pdf, .doc, etc.) **[on github now]**
 - Extend malicious check module to query totalhash.com and threatexpert.com **[on github now]**
-- Update DNS module to optionally only report subdomains/hostnames that resolve
-- Update Port Scanner module to also be able to scan identified netblocks
+- Update DNS module to optionally only report subdomains/hostnames that resolve **[on github now]**
+- Update Port Scanner module to also be able to scan identified netblocks **[on github now]**
 - LinkedIn, Google+, Xing. Jigsaw and Facebook modules (if not too hindered by their APIs and vetting)
 - Github and Twitter modules
 
