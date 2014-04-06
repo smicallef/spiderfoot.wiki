@@ -5,6 +5,8 @@
 - Module to extract 'Keywords'
 - Module to extract downloadable file names (.exe, .pdf, .doc, etc.) [on github now]
 - Extend malicious check module to query totalhash.com and threatexpert.com [on github now]
+- Update DNS module to optionally only report subdomains/hostnames that resolve
+- Update Port Scanner module to also be able to scan identified netblocks
 
 ## 2.2 Major Release: May/June
 - Revised data model (enabling the targeting of more than just domain names)
