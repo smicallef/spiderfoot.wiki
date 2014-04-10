@@ -4,6 +4,7 @@
 - Extend malicious check module to query totalhash.com and threatexpert.com **[on github now]**
 - Update DNS module to optionally only report subdomains/hostnames that resolve **[on github now]**
 - Update Port Scanner module to also be able to scan identified netblocks **[on github now]**
+- Update Malicious checker module to check nothink.org's lists **[on github now]**
 - LinkedIn, Google+, Xing. Jigsaw and Facebook modules (if not too hindered by their APIs and vetting)
 - Github and Twitter modules
 
