@@ -5,7 +5,8 @@
 - Update DNS module to optionally only report subdomains/hostnames that resolve **[on github now]**
 - Update Port Scanner module to also be able to scan identified netblocks **[on github now]**
 - Update Malicious checker module to check nothink.org's lists **[on github now]**
-- LinkedIn, Google+, Xing. Jigsaw and Facebook modules (if not too hindered by their APIs and vetting)
+- Integration with robtex.com for finding hosts sharing the same IP
+- LinkedIn, Google+ and Facebook modules
 - Github and Twitter modules
 
 ## 2.2 Major Release: May/June
