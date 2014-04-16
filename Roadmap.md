@@ -9,6 +9,7 @@
 - Identify LinkedIn, Google+ and Facebook profiles for any identified names **[on github now]**
 - Integration with robtex.com for finding hosts sharing the same IP **[on github now]**
 - Yahoo searching **[on github now]**
+- Module to check projecthoneypot.org **[on github now]**
 - Github and Twitter modules
 
 ## 2.2 Major Release: May/June
