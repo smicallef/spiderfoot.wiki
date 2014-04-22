@@ -10,7 +10,7 @@
 - Integration with robtex.com for finding hosts sharing the same IP **[on github now]**
 - Yahoo searching **[on github now]**
 - Module to check projecthoneypot.org **[on github now]**
-- Github and Twitter modules
+- Module for using a custom source of malicious IPs/domains
 
 ## 2.2 Major Release: May/June
 - Revised data model (enabling the targeting of more than just domain names)
@@ -22,7 +22,8 @@
 - Searching
 - Scan configuration profiles
 
-## Upcoming releases (2.3 - 2.4)
+## Upcoming releases (2.2.x, 2.3 - 2.4)
+- Github and Twitter modules, and other modules based on OAuth (Google+, LinkedIn, etc.)
 - Even more advanced visualizations
 - Make use of risk, confidence and visibility scoring in modules
 - Alternative SQL database back-end for more scale and faster performance
