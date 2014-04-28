@@ -1,3 +1,17 @@
+## 2.1.4 Release - Enhancements & Bug fix release
+- New module to extract cookies
+- New module to extract downloadable file names (.exe, .pdf, .doc, etc.)
+- Extended malicious check module to query totalhash.com and threatexpert.com
+- Updated DNS module to optionally only report subdomains/hostnames that resolve
+- Updated Port Scanner module to also be able to scan identified netblocks
+- Updated Malicious checker module to check nothink.org's lists
+- Better detection for when Google or Bing throw up blocks/CAPTCHAs
+- Identify LinkedIn, Google+ and Facebook profiles for any identified names
+- Integration with robtex.com for finding hosts sharing the same IP
+- Yahoo searching
+- Module to check projecthoneypot.org
+- Module for using a custom source of malicious IPs/domains
+
 ## 2.1.3 - Enhancements & Bug fix release
 - AlienVault and OpenBL.org checks added to malicious checker
 - VirusTotal, SHODAN and PasteBin modules
