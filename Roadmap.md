@@ -1,7 +1,6 @@
 ## 2.2 Major Release: May/June
-- Revised data model (enabling the targeting of more than just domain names)
+- Start with a target of more than just domains (Hostnames, IPs, Netblocks, etc.)
 - More visualizations
-- Extract file meta data
 - Multiple simultaneous scans
 - UI enhancements
 - Basic CLI capabilities
