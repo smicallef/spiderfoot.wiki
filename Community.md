@@ -2,6 +2,7 @@ The SpiderFoot user community is gradually growing.. check out these contributio
 
 SpiderFoot 2.1.x
 ------------------
+* http://openstack.prov12n.com/getting-started-with-spiderfoot/ - Quick intro by Cody Bunch
 * http://holisticinfosec.blogspot.ch/2014/03/toolsmith-spiderfoot.html - A write-up by Russ McRee
 
 SpiderFoot 2.0.x
