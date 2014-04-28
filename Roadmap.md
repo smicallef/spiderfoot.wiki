@@ -1,17 +1,3 @@
-## 2.1.4 Release: Late April / Early May
-- Module to extract cookies **[on github now]**
-- Module to extract downloadable file names (.exe, .pdf, .doc, etc.) **[on github now]**
-- Extend malicious check module to query totalhash.com and threatexpert.com **[on github now]**
-- Update DNS module to optionally only report subdomains/hostnames that resolve **[on github now]**
-- Update Port Scanner module to also be able to scan identified netblocks **[on github now]**
-- Update Malicious checker module to check nothink.org's lists **[on github now]**
-- Better detection for when Google or Bing throw up blocks/CAPTCHAs **[on github now]**
-- Identify LinkedIn, Google+ and Facebook profiles for any identified names **[on github now]**
-- Integration with robtex.com for finding hosts sharing the same IP **[on github now]**
-- Yahoo searching **[on github now]**
-- Module to check projecthoneypot.org **[on github now]**
-- Module for using a custom source of malicious IPs/domains
-
 ## 2.2 Major Release: May/June
 - Revised data model (enabling the targeting of more than just domain names)
 - More visualizations
