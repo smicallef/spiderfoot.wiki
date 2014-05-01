@@ -1,15 +1,17 @@
 ## 2.2 Major Release: May/June
 - Start with a target of more than just domains (Hostnames, IPs, Netblocks, etc.)
-- More visualizations
-- Multiple simultaneous scans
-- UI enhancements
-- Basic CLI capabilities
-- Searching
+- Different database architecture for faster performance and...
+- ... Simultaneous scans
+- Change data model to be more flexible
 - Scan configuration profiles
+- Search/Filtering
+- Module to look for common UDP services on identified IPs (SNMP, TFTP, DNS, ...)
+- Additional visualizations
+- User Manual!
 
 ## Upcoming releases (2.2.x, 2.3 - 2.4)
 - Github and Twitter modules, and other modules based on OAuth (Google+, LinkedIn, etc.)
-- Even more advanced visualizations
+- Interactive mode
 - Make use of risk, confidence and visibility scoring in modules
 - Alternative SQL database back-end for more scale and faster performance
 
