@@ -3,6 +3,7 @@
 - Different database architecture for faster performance and...
 - ... Simultaneous scans
 - More threading for faster performance
+- Authenticated usage
 - Change data model to be more flexible
 - Scan configuration profiles
 - Search/Filtering
