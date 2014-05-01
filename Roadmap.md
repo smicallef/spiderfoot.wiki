@@ -6,6 +6,7 @@
 - Scan configuration profiles
 - Search/Filtering
 - Module to look for common UDP services on identified IPs (SNMP, TFTP, DNS, ...)
+- Module to look for backup/old/temporary files (.bak, .old, .tmp, etc.)
 - Additional visualizations
 - User Manual!
 
