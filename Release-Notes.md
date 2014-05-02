@@ -1,3 +1,12 @@
+## 2.1.5 - Bug fix release
+- Fixed UTF8 error when handling some cookies
+- Reduced false positives in PasteBin results and improved result identification
+- Smarter by default for finding LinkedIn profiles
+- Additional TCP ports added by default (Oracle, Sybase, MySQL, MSSQL, PostgreSQL, VNC, Remote Desktop)
+- Fixed file meta reader bug when XML is malformed in office files
+- Made name finder module tunable
+- sfp_dns caches resolved names so that names aren't re-resolved
+
 ## 2.1.4 - Enhancements & Bug fix release
 - New module to extract cookies
 - New module to extract downloadable file names (.exe, .pdf, .doc, etc.)
