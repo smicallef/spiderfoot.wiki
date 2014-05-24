@@ -1,4 +1,4 @@
-## 2.2 Major Release: May/June
+## 2.2 Major Release: mid-to-late June
 - Start with a target of more than just domains (Hostnames, IPs, Netblocks, etc.)
 - Different database architecture for faster performance and...
 - ... Simultaneous scans
