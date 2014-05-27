@@ -1,10 +1,10 @@
 ## 2.2 Major Release: mid-to-late June
-- Start with a target of more than just domains (Hostnames, IPs, Netblocks, etc.)
+- Start with a target of more than just domains (Hostnames, IPs, Netblocks, etc.) ** on github (2.2 branch) **
+- Change data model to be more flexible ** on github (2.2 branch) **
 - Different database architecture for faster performance and...
 - ... Simultaneous scans
 - More threading for faster performance
 - Authenticated usage
-- Change data model to be more flexible
 - Scan configuration profiles
 - Search/Filtering
 - User Manual!
