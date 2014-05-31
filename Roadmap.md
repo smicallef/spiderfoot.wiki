@@ -2,12 +2,11 @@
 - Start with a target of more than just domains (Hostnames, IPs, Netblocks, etc.) ** on github (2.2 branch) **
 - Change data model to be more flexible ** on github (2.2 branch) **
 - Different database architecture for faster performance and...
-- ... Simultaneous scans
+- ... Simultaneous scans ** on github (2.2 branch) **
 - More threading for faster performance
 - Authenticated usage
 - Scan configuration profiles
 - Search/Filtering
-- User Manual!
 
 ## Upcoming releases (2.2.x, 2.3 - 2.4)
 - Module to look for common UDP services on identified IPs (SNMP, TFTP, DNS, ...)
