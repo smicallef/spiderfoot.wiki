@@ -1,3 +1,11 @@
+## 2.2 - Major Release
+- Start with a target of more than just domains (Hostnames, IPs, Netblocks, etc.)
+- Clean-up back-end data model to be more flexible
+- Simultaneous scans
+- More threading for faster performance
+- Search/Filtering
+- Bunch of bug fixes
+
 ## 2.1.5 - Bug fix release
 - Fixed UTF8 error when handling some cookies
 - Reduced false positives in PasteBin results and improved result identification
