@@ -1,4 +1,4 @@
-## 2.2 - Major Release
+## 2.2.0 - Major release
 - Start with a target of more than just domains (Hostnames, IPs, Netblocks, etc.)
 - Clean-up back-end data model to be more flexible
 - Simultaneous scans
