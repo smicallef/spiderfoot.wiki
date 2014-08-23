@@ -8,6 +8,7 @@
 - Module to identify common error messages (PHP, SQL, etc.)
 - Module to obtain IPv6 information
 - Module to obtain Domain registrar information
+- Module to query archive.org to find very old or very new web pages
 - Authenticated usage
 - Better data export/import
 
