@@ -1,15 +1,19 @@
-## Upcoming releases (2.2.x, 2.3 - 2.4)
-- Module to look for common UDP services on identified IPs (SNMP, TFTP, DNS, ...)
+## SpiderFoot 2.2.1 (mid September, 2014)
 - Module to look for backup/old/temporary files (.bak, .old, .tmp, etc.)
-- Scan configuration profiles
-- Additional visualizations
-- Authenticated usage and user management
-- Github and Twitter modules, and other modules based on OAuth (Google+, LinkedIn, etc.)
-- Module for feeding data into an alternate back-end (Cassandra, Lucene, PostgreSQL, Hadoop...)
-- Interactive mode
-- Make use of risk, confidence and visibility scoring in modules
+- Module to look for common UDP services on identified IPs (SNMP, TFTP, DNS, ...)
+- More visualizations
 
-## Medium term releases (2.5 - 2.7)
+## Future 2.2.x releases (October-December, 2014)
+- Confidence and visibility scoring
+- Module to obtain IPv6 information
+- Module to obtain Domain registrar information
+- Authenticated usage
+- Better data export/import
+
+## Longer term (2.3 - 2.4)
+- Scan configuration profiles
+- Integration with vulnerability scanners
+- Module for feeding data into an alternate back-end (Cassandra, Lucene, PostgreSQL, Hadoop...)
+- Interactive / command-line mode
 - Pull down latest modules from github via the UI
 - Compare scan results to identify differences
-- ...
