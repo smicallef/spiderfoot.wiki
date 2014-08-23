@@ -5,6 +5,7 @@
 
 ### Future 2.2.x releases (October-December, 2014)
 - Confidence and visibility scoring
+- Module to identify common error messages (PHP, SQL, etc.)
 - Module to obtain IPv6 information
 - Module to obtain Domain registrar information
 - Authenticated usage
