@@ -21,7 +21,6 @@
 | malc0de.com | http://malc0de.com | Blacklists. |
 | malwaredomains.com | http://www.malwaredomainlist.com | Blacklists. |
 | McAfee SiteAdvisor | http://www.siteadvisor.com | Site safety checker. |
-| Mozilla's TLD list | http://mxr.mozilla.org/mozilla-central/source/netwerk/dns/effective_tld_names.dat|
 | NameDroppers| http://www.namedroppers.org|
 | Nothink.org | http://www.nothink.org| Blacklists.|
 | OpenBL | http://www.openbl.org| Blacklists.|
