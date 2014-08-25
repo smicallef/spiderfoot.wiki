@@ -17,6 +17,7 @@ Different SpiderFoot modules query the below sources to aid in the footprinting 
 | Google+ | http://plus.google.com|Scraping but future version to also use API.|
 | Google Safe Browsing | http://www.google.com/safebrowsing | Site safety checker. |
 | PasteBin     | http://www.pastebin.com|Achieved through Google scraping.|
+| Project Honeypot | http://www.projecthoneypot.org | Blacklists. |
 | LinkedIn| http://www.linkedin.com|Scraping but future version to also use API.|
 | malc0de.com | http://malc0de.com | Blacklists. |
 | malwaredomains.com | http://www.malwaredomainlist.com | Blacklists. |
