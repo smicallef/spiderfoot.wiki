@@ -25,17 +25,17 @@ Different SpiderFoot modules query the below sources to aid in the footprinting 
 | OpenBL | http://www.openbl.org| Blacklists.|
 | PasteBin     | http://www.pastebin.com|Achieved through Google scraping.|
 | PhishTank | http://www.phishtank.org | Identified phishing sites.|
-| Project Honeypot | http://www.projecthoneypot.org | Blacklists. |
+| Project Honeypot | http://www.projecthoneypot.org | Blacklists. API key needed. |
 | RIPE/ARIN    | http://stat.ripe.net/|
 | Robtex | http://www.robtex.com|
 | SANS ISC| http://isc.sans.edu| Internet Storm Center IP reputation database.|
-| SHODAN | http://www.shodanhq.com| API Key needed.|
+| SHODAN | http://www.shodanhq.com| API key needed.|
 | SORBS | http://www.sorbs.net | Blacklists.|
 | SpamHaus | http://www.spamhaus.org | Blacklists.|
 | ThreatExpert | http://www.threatexpert.com| Blacklists. |
 | TOR Node List | http://torstatus.blutmagie.de |
 | TotalHash.com | http://www.totalhash.com | Domains/IPs used by malware.|
 | UCEPROTECT | http://www.uceprotect.net | Blacklists.|
-| VirusTotal | http://www.virustotal.com| Domains/IPs used by malware.|
+| VirusTotal | http://www.virustotal.com| Domains/IPs used by malware. API key needed.|
 | Yahoo        | http://www.yahoo.com|Scraping but future version to also use API.|
 | Zone-H | http://www.zone-h.org|Easy to get black-listed. Log onto the site in a browser from the IP you're scanning from first and enter the CAPTCHA, then it should be fine.|
