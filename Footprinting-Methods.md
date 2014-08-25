@@ -1,5 +1,7 @@
 ** STILL DRAFT **
 
+Note that some of the below methods will differ or not apply depending on the type of your target. For instance, if you're targeting an IP address, no look-ups against Internet TLDs will be performed.
+
 **DNS**
 * Brute-forcing of common sub-domain names to find Hostnames
 * Reverse look-ups of identified IP addresses to find Hostnames
