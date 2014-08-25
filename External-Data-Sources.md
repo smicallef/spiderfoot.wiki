@@ -16,8 +16,6 @@ Different SpiderFoot modules query the below sources to aid in the footprinting 
 | Google       | http://www.google.com|Scraping but future version to also use API.|
 | Google+ | http://plus.google.com|Scraping but future version to also use API.|
 | Google Safe Browsing | http://www.google.com/safebrowsing | Site safety checker. |
-| PasteBin     | http://www.pastebin.com|Achieved through Google scraping.|
-| Project Honeypot | http://www.projecthoneypot.org | Blacklists. |
 | LinkedIn| http://www.linkedin.com|Scraping but future version to also use API.|
 | malc0de.com | http://malc0de.com | Blacklists. |
 | malwaredomains.com | http://www.malwaredomainlist.com | Blacklists. |
@@ -25,7 +23,9 @@ Different SpiderFoot modules query the below sources to aid in the footprinting 
 | NameDroppers| http://www.namedroppers.org|
 | Nothink.org | http://www.nothink.org| Blacklists.|
 | OpenBL | http://www.openbl.org| Blacklists.|
+| PasteBin     | http://www.pastebin.com|Achieved through Google scraping.|
 | PhishTank | http://www.phishtank.org | Identified phishing sites.|
+| Project Honeypot | http://www.projecthoneypot.org | Blacklists. |
 | RIPE/ARIN    | http://stat.ripe.net/|
 | Robtex | http://www.robtex.com|
 | SANS ISC| http://isc.sans.edu| Internet Storm Center IP reputation database.|
