@@ -1,4 +1,4 @@
-** STILL DRAFT **
+Different SpiderFoot modules query the below sources to aid in the footprinting process.
 
 | Source       | Location                   | Notes |
 |:------------ |:---------------------------|:------|
