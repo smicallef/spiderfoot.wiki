@@ -1,9 +1,5 @@
 ** STILL DRAFT **
 
-Note that some of the below methods will differ or not apply depending on the type of your target. For instance, if you're targeting an IP address, no look-ups against Internet TLDs will be performed.
-
-External Data Sources:
-
 | Source       | Location                   | Notes |
 |:------------ |:---------------------------|:------|
 | DNS          | Your configured DNS server. | Defaults to your local DNS but can be configured to whatever IP address you supply SpiderFoot.|
