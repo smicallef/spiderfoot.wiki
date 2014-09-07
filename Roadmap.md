@@ -1,5 +1,6 @@
 ### 2.2.1 (mid September, 2014)
-- Module to look for backup/old/temporary files (.bak, .old, .tmp, etc.)
+- Module to look for backup/old/temporary files (.bak, .old, .tmp, etc.) ** on github now **
+- Update malware checker module to search malwaredomains.com ** on github now **
 - Module to look for common UDP services on identified IPs (SNMP, TFTP, DNS, ...)
 - More visualizations
 
