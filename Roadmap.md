@@ -2,10 +2,10 @@
 - Module to look for backup/old/temporary files (.bak, .old, .tmp, etc.) ** on github now **
 - Update malware checker module to search malwaredomains.com ** on github now **
 - Update DNS module to identify IPv6 addresses of hosts ** on github now **
-- Module to look for common UDP services on identified IPs (SNMP, TFTP, DNS, ...)
 - Module to look for adblocker matches in spidered links
 
 ### Future 2.2.x releases (2015 Q1)
+- Module to look for common UDP services on identified IPs (SNMP, TFTP, DNS, ...)
 - More visualizations
 - TOR proxy integration
 - Confidence and visibility scoring
