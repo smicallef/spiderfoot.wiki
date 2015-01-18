@@ -4,6 +4,8 @@
 - Update DNS module to identify IPv6 addresses of hosts ** on github now **
 - Module to look for adblocker matches in spidered links ** on github now **
 - Module to look for common error messages (PHP, SQL, etc.) ** on github now **
+- Fix parsing of bing and robtex results when finding shared IPs
+
 
 ### Future 2.2.x releases (2015 Q1-Q2)
 - Module to look for common UDP services on identified IPs (SNMP, TFTP, DNS, ...)
