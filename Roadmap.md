@@ -4,16 +4,16 @@
 - Update DNS module to identify IPv6 addresses of hosts ** on github now **
 - Module to look for adblocker matches in spidered links
 
-### Future 2.2.x releases (2015 Q1)
+### Future 2.2.x releases (2015 Q1-Q2)
 - Module to look for common UDP services on identified IPs (SNMP, TFTP, DNS, ...)
 - More visualizations
+- Import data from outside sources to supplement the footprint (e.g. port scans, vulnerability scans)
 - TOR proxy integration
 - Confidence and visibility scoring
 - Module to identify common error messages (PHP, SQL, etc.)
 - Module to obtain Domain registrar information
 - Module to query archive.org to find very old or very new web pages
 - Authenticated usage
-- Better data export/import
 
 ### Longer term releases
 - Scan configuration profiles
