@@ -1,3 +1,12 @@
+## 2.3.0 - Major release
+- New module to look for backup/old/temporary files (.bak, .old, .tmp, etc.)
+- Updated malware checker module to search malwaredomains.com
+- Updated DNS module to identify IPv6 addresses of hosts
+- New module to look for adblocker matches in spidered links
+- New module to look for common error messages (PHP, SQL, etc.)
+- Fixed parsing of bing and robtex results when finding shared IPs
+- Fixed a visualisation bug fix in the discovery path visualisation
+
 ## 2.2.0 - Major release
 - Start with a target of more than just domains (Hostnames, IPs, Netblocks, etc.)
 - Clean-up back-end data model to be more flexible
