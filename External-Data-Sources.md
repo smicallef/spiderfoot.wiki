@@ -3,6 +3,7 @@ Different SpiderFoot modules query the below sources to aid in the footprinting 
 | Source       | Location                   | Notes |
 |:------------ |:---------------------------|:------|
 | abuse.ch | http://www.abuse.ch | Various malware trackers.|
+| AdBlock | https://easylist-downloads.adblockplus.org/easylist.txt | AdBlock pattern matches |
 | AlienVault | https://reputation.alienvault.com| AlienVault's IP reputation database.|
 | Autoshun.org | http://www.autoshun.org| Blacklists.|
 | AVG Site Safety Report | http://www.avgthreatlabas.com | Site safety checker. |
