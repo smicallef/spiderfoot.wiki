@@ -1,5 +1,6 @@
 ### 2.4.0, April-May 2015
-- Domain registrar module
+- Domain registrar / WHOIS module ** on github now **
+- PGP Key lookup module ** on github now **
 - archive.org module
 - Interactive mode / command-line in the browser
 - Loading data from external sources to supplement the footprint
