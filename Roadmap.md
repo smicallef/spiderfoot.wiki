@@ -1,6 +1,8 @@
 ### 2.4.0, April-May 2015
 - Domain registrar / WHOIS module ** on github now **
 - PGP Key lookup module ** on github now **
+- HaveIBeenPwned?.com module ** on github now **
+- Account finder module ** on github now **
 - archive.org module
 - Interactive mode / command-line in the browser
 - Loading data from external sources to supplement the footprint
