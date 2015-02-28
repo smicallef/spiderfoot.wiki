@@ -3,13 +3,15 @@
 - PGP Key lookup module ** on github now **
 - HaveIBeenPwned?.com module ** on github now **
 - Account finder module ** on github now **
+- Extract image meta data ** on github now **
+- Extract tags about software used based on image and doc meta  data ** on github now **
 - archive.org module
-- Interactive mode / command-line in the browser
-- Loading data from external sources to supplement the footprint
-- More visualizations
 
 ### Other ideas for the future...
 - TOR proxy integration
+- Interactive mode / command-line in the browser
+- Loading data from external sources to supplement the footprint
+- More visualizations
 - Confidence and visibility scoring
 - Authenticated usage
 - Scan configuration profiles
