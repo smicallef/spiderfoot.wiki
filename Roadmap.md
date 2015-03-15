@@ -1,4 +1,4 @@
-### 2.4.0, April-May 2015
+### 2.4.0, March 2015
 - Domain registrar / WHOIS module ** on github now **
 - PGP Key lookup module ** on github now **
 - HaveIBeenPwned?.com module ** on github now **
@@ -6,6 +6,7 @@
 - Extract image meta data ** on github now **
 - Extract tags about software used based on image and doc meta  data ** on github now **
 - archive.org module
+- Extract potential names from e-mail addresses
 
 ### Other ideas for the future...
 - TOR proxy integration
