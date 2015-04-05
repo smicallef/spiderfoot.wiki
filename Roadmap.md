@@ -7,11 +7,16 @@
 - Extract tags about software used based on image and doc meta  data ** on github now **
 - GEXF export for working with the data in data viz tools like Gephi ** on github now **
 - Built-in node graph visualizations ** on github now **
-- archive.org module
-- Extract potential names from e-mail addresses
-- Repeat and clone scan capabilities
-- Filtering the scan list
-- Bulk operations across scans (export, delete, stop, repeat)
+- Extract potential names from e-mail addresses ** on github now **
+- Repeat and clone scan capabilities ** on github now **
+- Filtering the scan list ** on github now **
+- Bulk operations across scans (export, delete, stop, repeat) ** on github now **
+
+### Modules to develop...
+- archive.org
+- Netcraft
+- LinkedIn
+- Github
 
 ### Other ideas for the future...
 - TOR proxy integration
