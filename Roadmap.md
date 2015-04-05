@@ -9,6 +9,9 @@
 - Built-in node graph visualizations ** on github now **
 - archive.org module
 - Extract potential names from e-mail addresses
+- Repeat and clone scan capabilities
+- Filtering the scan list
+- Bulk operations across scans (export, delete, stop, repeat)
 
 ### Other ideas for the future...
 - TOR proxy integration
