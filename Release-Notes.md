@@ -1,3 +1,17 @@
+## 2.4.0 - Major release
+- Domain registrar / WHOIS module
+- PGP Key lookup module
+- HaveIBeenPwned?.com module
+- Account finder module
+- Extract image meta data
+- Extract tags about software used based on image and doc meta  data
+- GEXF export for working with the data in data viz tools like Gephi
+- Built-in node graph visualizations
+- Extract potential names from e-mail addresses
+- Repeat and clone scan capabilities
+- Filtering the scan list
+- Bulk operations across scans (export, delete, stop, repeat)
+
 ## 2.3.0 - Major release
 - New module to look for backup/old/temporary files (.bak, .old, .tmp, etc.)
 - Updated malware checker module to search malwaredomains.com
