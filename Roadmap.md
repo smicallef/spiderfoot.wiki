@@ -1,8 +1,11 @@
-### Modules to develop...
-- archive.org
-- Netcraft
-- LinkedIn
-- Github
+### 2.5.0, June/July 2015
+- archive.org module
+- Netcraft module
+- Github module
+- Improvements to social media and account finder modules
+- PostgreSQL back-end support
+- Authentication
+- Basic scripting/API capabilities
 
 ### Other ideas for the future...
 - TOR proxy integration
