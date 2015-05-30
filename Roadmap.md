@@ -6,6 +6,8 @@
 - PostgreSQL back-end support
 - Authentication
 - Basic scripting/API capabilities
+- Additional visualisations
+- Running scans in intrusive or non-intrusive mode
 
 ### Other ideas for the future...
 - TOR proxy integration
