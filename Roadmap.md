@@ -2,7 +2,7 @@
 - archive.org module
 - Netcraft module
 - Github module
-- Improvements to social media and account finder modules
+- Improvements to social media and account finder modules ** on github now **
 - PostgreSQL back-end support
 - Authentication
 - Basic scripting/API capabilities
