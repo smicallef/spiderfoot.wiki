@@ -2,10 +2,8 @@
 - archive.org module
 - Netcraft module
 - Github module
+- Onion search (dark web) module
 - Improvements to social media and account finder modules ** on github now **
-- PostgreSQL back-end support
-- Authentication
-- Basic scripting/API capabilities
 - Additional visualisations
 - Running scans in intrusive or non-intrusive mode
 
