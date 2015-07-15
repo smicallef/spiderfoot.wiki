@@ -1,6 +1,5 @@
 ### 2.5.0, June/July 2015
 - archive.org module
-- Netcraft module
 - Github module
 - Onion search (dark web) module
 - Improvements to social media and account finder modules ** on github now **
