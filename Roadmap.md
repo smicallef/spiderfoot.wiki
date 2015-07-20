@@ -1,10 +1,10 @@
 ### 2.5.0, June/July 2015
 - archive.org module
 - Github module
-- Onion search (dark web) module
+- Onion search (dark web) module ** on github now **
 - Improvements to social media and account finder modules ** on github now **
 - Additional visualisations
-- TOR proxy integration
+- TOR proxy integration ** on github now **
 
 ### Other ideas for the future...
 - Interactive mode / command-line in the browser
