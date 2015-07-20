@@ -1,5 +1,5 @@
 ### 2.5.0, June/July 2015
-- archive.org module
+- archive.org module ** on github now **
 - Github module
 - Onion search (dark web) module ** on github now **
 - Improvements to social media and account finder modules ** on github now **
