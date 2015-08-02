@@ -1,3 +1,11 @@
+## 2.5.0 - Major release
+- archive.org module
+- Github module
+- DuckDuckGo module
+- Onion search (dark web) module
+- Improvements to social media and account finder modules
+- TOR proxy integration
+
 ## 2.4.0 - Major release
 - Domain registrar / WHOIS module
 - PGP Key lookup module
