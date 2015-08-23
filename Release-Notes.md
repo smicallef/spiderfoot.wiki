@@ -1,3 +1,7 @@
+## 2.5.1 - Bug fix and minor enhancement release
+- sfp_coderepo and sfp_duckduckgo.py bug fixes causing JSON errors.
+- New module: sfp_hosting to find whether IPs fall within known hosting ranges.
+
 ## 2.5.0 - Major release
 - archive.org module
 - Github module
