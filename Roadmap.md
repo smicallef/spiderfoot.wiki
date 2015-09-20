@@ -1,7 +1,10 @@
-### Other ideas for the future...
-- Interactive mode / command-line in the browser
-- Loading data from external sources to supplement the footprint
-- More visualizations and configurability
-- Confidence and visibility scoring
-- Scan configuration profiles
-- API
+### Bug fix release (before end September)
+- Search bug for certain wildcard regexps
+- Too many false positives for some modules
+- Google/Bing/Yahoo module refresh to handle new page formats
+
+### Next major release (mid to late October)
+- Marking results as false positive
+- Confidence, visibility and risk scoring
+- Malware sandbox tester module
+- Scan profiles
