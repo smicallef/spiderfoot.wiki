@@ -4,6 +4,7 @@
   - Too many false positives for some modules
   - Google/Bing/Yahoo/Robtex module refresh to handle new page formats
 - Marking results as false positive (on Github now)
+- Update sfp_pastebin to be more generic and search multiple paste sites (on Github now)
 - Malware sandbox tester module
 - Module to check public vulnerability sites (xssposed.com, etc.)
 - Scan profiles
