@@ -1,10 +1,11 @@
-### Bug fix release (before end September)
-- Search bug for certain wildcard regexps
-- Too many false positives for some modules
-- Google/Bing/Yahoo module refresh to handle new page formats
-
 ### Next major release (mid to late October)
-- Marking results as false positive
-- Confidence, visibility and risk scoring
+- Bug fixes (all now on Github)
+  - Search bug for certain wildcard regexps
+  - Too many false positives for some modules
+  - Google/Bing/Yahoo/Robtex module refresh to handle new page formats
+- Marking results as false positive (on Github now)
 - Malware sandbox tester module
+- Module to check public vulnerability sites (xssposed.com, etc.)
 - Scan profiles
+- Update sfp_coderepo module to include searchcode.com
+- Additional threat intelligence feeds added to sfp_malcheck.py
