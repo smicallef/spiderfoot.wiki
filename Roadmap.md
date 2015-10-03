@@ -7,5 +7,5 @@
 - Update sfp_pastebin to be more generic and search multiple paste sites (on Github now)
 - New module to check public vulnerability sites (xssposed.com, etc.)
 - Update sfp_coderepo module to include searchcode.com
-- Additional threat intelligence feeds added to sfp_malcheck.py
+- Additional threat intelligence feeds added to sfp_malcheck.py (on Github now)
 - Scan profiles
