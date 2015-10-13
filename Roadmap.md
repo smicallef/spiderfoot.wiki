@@ -5,7 +5,7 @@
   - Google/Bing/Yahoo/Robtex module refresh to handle new page formats
 - Marking results as false positive (on Github now)
 - Update sfp_pastebin to be more generic and search multiple paste sites (on Github now)
-- New module to check public vulnerability sites (xssposed.com, etc.)
+- New module to check public vulnerability sites (xssposed.com, etc.) (on Github now)
 - Update sfp_coderepo module to include searchcode.com
 - Additional threat intelligence feeds added to sfp_malcheck.py (on Github now)
 - Scan profiles
