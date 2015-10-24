@@ -2,12 +2,12 @@
 - New module to check public vulnerability sites (xssposed.com, etc.)
 - Additional threat intelligence feeds added to sfp_malcheck.py
 - Update sfp_pastebin to be more generic and search multiple paste sites
+- Marking results as false positive
+- Scan by use case instead of just by module or data element type
 - Bug fixes
   - Search bug for certain wildcard regexps
   - Too many false positives for some modules
   - Google/Bing/Yahoo/Robtex module refresh to handle new page formats
-- Marking results as false positive
-- Scan by use case instead of just by module or data element type
 
 ## 2.5.1 - Enhancements & Bug fix release
 - sfp_coderepo and sfp_duckduckgo bug fixes causing JSON errors.
