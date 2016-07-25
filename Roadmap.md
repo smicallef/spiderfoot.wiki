@@ -1,7 +1,7 @@
 ## SpiderFoot 2.7 (June-July)
 - Basic authentication and HTTPS support for accessing SpiderFoot itself (**completed on github**)
 - Incorporate additional threat intel feeds (**completed on github**)
-- New use case for fully passive intelligence gathering
+- New use case for fully passive intelligence gathering (**completed on github**)
 - Module categorization for more flexible module selection
 - sfp_spider overhaul for better performance, reduced false positives and more data extraction (**completed on github**)
 - Phone number extraction (**completed on github**)
