@@ -1,6 +1,14 @@
 ## SpiderFoot 2.7 (June-July)
 - Basic authentication and HTTPS support for accessing SpiderFoot itself (**completed on github**)
 - Incorporate additional threat intel feeds (**completed on github**)
+   - IBM X-Force Exchange (**completed on github**)
+   - BotScout (**completed on github**)
+   - MalwarePatrol (**completed on github**)
+   - SpamCop (**completed on github**)
+   - bitcash.cz (**completed on github**)
+   - maxmind.com (**completed on github**)
+   - VXVault
+   - VOIPBL
 - New use case for fully passive intelligence gathering (**completed on github**)
 - Module categorization for more flexible module selection
 - sfp_spider overhaul for better performance, reduced false positives and more data extraction (**completed on github**)
