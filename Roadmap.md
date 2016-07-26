@@ -1,6 +1,6 @@
 ## SpiderFoot 2.7 (June-July)
 - Basic authentication and HTTPS support for accessing SpiderFoot itself (**completed on github**)
-- Incorporate additional threat intel feeds (**completed on github**)
+- Incorporate additional threat intel feeds
    - IBM X-Force Exchange (**completed on github**)
    - BotScout (**completed on github**)
    - MalwarePatrol (**completed on github**)
