@@ -7,8 +7,8 @@
    - SpamCop (**completed on github**)
    - bitcash.cz (**completed on github**)
    - maxmind.com (**completed on github**)
-   - VXVault
-   - VOIPBL
+   - VXVault (**completed on github**)
+   - VOIPBL (**completed on github**)
 - New use case for fully passive intelligence gathering (**completed on github**)
 - Module categorization for more flexible module selection
 - sfp_spider overhaul for better performance, reduced false positives and more data extraction (**completed on github**)
