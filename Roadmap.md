@@ -16,5 +16,5 @@
 - Improved recognition of international names
 - Bunch of bug fixes (**completed on github**)
 - Removed/Updated unreliable data sources:
-  - Removed domaintools for similar domains, only using namedroppers now
+  - Removed sfp_similar module - sources don't like scraping
   - Re-factored zone-h check to only look at their 'specialdefacements' RSS feed, not the archive (they don't seem to like scraping of their archive..)
