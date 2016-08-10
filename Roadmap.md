@@ -13,7 +13,6 @@
 - sfp_spider overhaul for better performance, reduced false positives and more data extraction (**completed on github**)
 - Phone number extraction (**completed on github**)
 - Amazon S3 bucket identification (**completed on github**)
-- Improved recognition of international names
 - Bunch of bug fixes (**completed on github**)
 - Removed/Updated unreliable data sources:
   - Removed sfp_similar module - sources don't like scraping
