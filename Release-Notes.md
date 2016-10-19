@@ -1,4 +1,4 @@
-## SpiderFoot 2.7.0
+## 2.7.0 - Major release
 - Basic authentication and HTTPS support for accessing SpiderFoot itself
 - Incorporate additional threat intel feeds
    - IBM X-Force Exchange
