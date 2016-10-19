@@ -1,3 +1,23 @@
+## SpiderFoot 2.7.0
+- Basic authentication and HTTPS support for accessing SpiderFoot itself
+- Incorporate additional threat intel feeds
+   - IBM X-Force Exchange
+   - BotScout
+   - MalwarePatrol
+   - SpamCop
+   - bitcash.cz
+   - maxmind.com
+   - VXVault
+   - VOIPBL
+- New use case for fully passive intelligence gathering
+- sfp_spider overhaul for better performance, reduced false positives and more data extraction
+- Phone number extraction
+- Amazon S3 bucket identification
+- Bunch of bug fixes
+- Removed/Updated unreliable data sources:
+  - Removed sfp_similar module - sources don't like scraping
+  - Re-factored zone-h check to only look at their 'specialdefacements' RSS feed, not the archive (they don't seem to like scraping of their archive..)
+
 ## 2.6.0 - Major release
 - New module to check public vulnerability sites (xssposed.com, etc.)
 - Additional threat intelligence feeds added to sfp_malcheck.py
