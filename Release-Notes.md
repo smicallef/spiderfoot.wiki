@@ -1,3 +1,5 @@
+Future release notes: http://www.spiderfoot.net/blog/
+
 ## 2.7.1 - Big bug fix and improvement release
    - sfp_xforce was not collecting passive DNS information, now it is.
    - sfp_xforce was still running even if you didn’t set an API key.
