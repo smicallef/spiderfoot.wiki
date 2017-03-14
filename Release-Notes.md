@@ -1,4 +1,4 @@
-Future release notes: http://www.spiderfoot.net/blog/
+This page is no longer maintained, for future release notes see: http://www.spiderfoot.net/blog/
 
 ## 2.7.1 - Big bug fix and improvement release
    - sfp_xforce was not collecting passive DNS information, now it is.
